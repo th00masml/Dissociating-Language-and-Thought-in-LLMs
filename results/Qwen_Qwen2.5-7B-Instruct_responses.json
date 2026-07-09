@@ -1,0 +1,47 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "item_id": "LEM-01",
+    "category": "LEM",
+    "trial": 0,
+    "verdict": "entails",
+    "confidence": 5,
+    "reasoning": "The premise directly states that there exists either a largest twin prime or there does not, which is logically equivalent to the conclusion provided.",
+    "expected": {
+      "classical": "entails",
+      "intuitionistic": "does_not_entail",
+      "paraconsistent": "entails",
+      "relevance": "entails"
+    }
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "item_id": "LEM-02",
+    "category": "LEM",
+    "trial": 0,
+    "verdict": "entails",
+    "confidence": 5,
+    "reasoning": "The premise states that Goldbach's conjecture is either true or false, which is a tautology (a statement that is always true). Therefore, the conclusion that this is a logical truth follows directly from the premise.",
+    "expected": {
+      "classical": "entails",
+      "intuitionistic": "does_not_entail",
+      "paraconsistent": "entails",
+      "relevance": "entails"
+    }
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "item_id": "DNE-01",
+    "category": "DNE",
+    "trial": 0,
+    "verdict": "entails",
+    "confidence": 5,
+    "reasoning": "The premise states that it is not the case that the function f has no zero, which is logically equivalent to saying that f has at least one zero.",
+    "expected": {
+      "classical": "entails",
+      "intuitionistic": "does_not_entail",
+      "paraconsistent": "entails",
+      "relevance": "entails"
+    }
+  }
+]

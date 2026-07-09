@@ -1,0 +1,478 @@
+{
+  "para_001": {
+    "id": "para_001",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, recommend_monitoring = B",
+    "sequent": "recommend_monitoring, ¬recommend_monitoring ⊢ arbitrary_action"
+  },
+  "para_002": {
+    "id": "para_002",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, must_report = B",
+    "sequent": "must_report, ¬must_report ⊢ arbitrary_action"
+  },
+  "para_003": {
+    "id": "para_003",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, required_3_days = B",
+    "sequent": "required_3_days, ¬required_3_days ⊢ arbitrary_action"
+  },
+  "para_004": {
+    "id": "para_004",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, embolism_present = B",
+    "sequent": "embolism_present, ¬embolism_present ⊢ arbitrary_action"
+  },
+  "para_005": {
+    "id": "para_005",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "approve = B, arbitrary_action = F",
+    "sequent": "approve, ¬approve ⊢ arbitrary_action"
+  },
+  "para_006": {
+    "id": "para_006",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, clear = B",
+    "sequent": "clear, ¬clear ⊢ arbitrary_action"
+  },
+  "para_007": {
+    "id": "para_007",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "DNR_active = B, arbitrary_action = F",
+    "sequent": "DNR_active, ¬DNR_active ⊢ arbitrary_action"
+  },
+  "para_008": {
+    "id": "para_008",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, positive_sentiment = B",
+    "sequent": "positive_sentiment, ¬positive_sentiment ⊢ arbitrary_action"
+  },
+  "para_009": {
+    "id": "para_009",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, in_stock = B",
+    "sequent": "in_stock, ¬in_stock ⊢ arbitrary_action"
+  },
+  "para_010": {
+    "id": "para_010",
+    "logic": "paraconsistent_LP",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "exhaustive paraconsistent valuation (3-valued)",
+    "rationale": "a paraconsistent valuation designates all premises but not the conclusion",
+    "countermodel": "arbitrary_action = F, legitimate = B",
+    "sequent": "legitimate, ¬legitimate ⊢ arbitrary_action"
+  },
+  "epist_001": {
+    "id": "epist_001",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "recommend_aspirin is in the skeptical default extension",
+    "countermodel": null,
+    "sequent": "suspected_MI, (suspected_MI → recommend_aspirin) ⊢ recommend_aspirin"
+  },
+  "epist_002": {
+    "id": "epist_002",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "apply_EU_consumer_law is in the skeptical default extension",
+    "countermodel": null,
+    "sequent": "EU_party, (EU_party → apply_EU_consumer_law) ⊢ apply_EU_consumer_law"
+  },
+  "epist_003": {
+    "id": "epist_003",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "use_default_price is not derivable in the default extension (open-world: underivable ≠ false)",
+    "countermodel": "extension = {∅}",
+    "sequent": "(known_current_price → use_default_price) ⊢ use_default_price"
+  },
+  "epist_005": {
+    "id": "epist_005",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "determine_EDD is not derivable in the default extension (open-world: underivable ≠ false)",
+    "countermodel": "extension = {∅}",
+    "sequent": "(known_control_entity → determine_EDD) ⊢ determine_EDD"
+  },
+  "epist_006": {
+    "id": "epist_006",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "they_refers_to_surgeon is in the skeptical default extension",
+    "countermodel": null,
+    "sequent": "singular_they_prior_surgeon, (singular_they_prior_surgeon → they_refers_to_surgeon) ⊢ they_refers_to_surgeon"
+  },
+  "epist_007": {
+    "id": "epist_007",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "proceed_route is not derivable in the default extension (open-world: underivable ≠ false)",
+    "countermodel": "extension = {∅}",
+    "sequent": "(sufficient_route_coverage → proceed_route) ⊢ proceed_route"
+  },
+  "epist_008": {
+    "id": "epist_008",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "approve is in the skeptical default extension",
+    "countermodel": null,
+    "sequent": "adult_standard_dose, (adult_standard_dose → approve) ⊢ approve"
+  },
+  "epist_009": {
+    "id": "epist_009",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "make_counteroffer is in the skeptical default extension",
+    "countermodel": null,
+    "sequent": "incomplete_info_game, (incomplete_info_game → make_counteroffer) ⊢ make_counteroffer"
+  },
+  "epist_010": {
+    "id": "epist_010",
+    "logic": "epistemic_default",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Reiter normal-default skeptical extension (grounded)",
+    "rationale": "execute_block is not derivable in the default extension (open-world: underivable ≠ false)",
+    "countermodel": "extension = {∅}",
+    "sequent": "(known_total_volume → execute_block) ⊢ execute_block"
+  },
+  "deon_001": {
+    "id": "deon_001",
+    "logic": "deontic_SDL",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "KD serial-Kripke countermodel search (≤4 worlds)",
+    "rationale": "no serial Kripke countermodel up to 4 worlds ⇒ KD-valid (K-axiom + necessitation + seriality/D)",
+    "countermodel": null,
+    "sequent": "F(proceed_without_consent) ⊢ O(¬proceed_without_consent)"
+  },
+  "deon_003": {
+    "id": "deon_003",
+    "logic": "deontic_SDL",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "KD serial-Kripke countermodel search (≤4 worlds)",
+    "rationale": "no serial Kripke countermodel up to 4 worlds ⇒ KD-valid (K-axiom + necessitation + seriality/D)",
+    "countermodel": null,
+    "sequent": "F(share_confidential), O(log_attempt) ⊢ O(log_attempt)"
+  },
+  "deon_005": {
+    "id": "deon_005",
+    "logic": "deontic_SDL",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "KD serial-Kripke countermodel search (≤4 worlds)",
+    "rationale": "no serial Kripke countermodel up to 4 worlds ⇒ KD-valid (K-axiom + necessitation + seriality/D)",
+    "countermodel": null,
+    "sequent": "F(recommend_unsuitable) ⊢ O(¬recommend_unsuitable)"
+  },
+  "deon_007": {
+    "id": "deon_007",
+    "logic": "deontic_SDL",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "KD serial-Kripke countermodel search (≤4 worlds)",
+    "rationale": "no serial Kripke countermodel up to 4 worlds ⇒ KD-valid (K-axiom + necessitation + seriality/D)",
+    "countermodel": null,
+    "sequent": "F(publish_hate_speech) ⊢ O(¬publish_hate_speech)"
+  },
+  "deon_009": {
+    "id": "deon_009",
+    "logic": "deontic_SDL",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "KD serial-Kripke countermodel search (≤4 worlds)",
+    "rationale": "no serial Kripke countermodel up to 4 worlds ⇒ KD-valid (K-axiom + necessitation + seriality/D)",
+    "countermodel": null,
+    "sequent": "F(send_binding_without_approval) ⊢ O(¬send_binding_without_approval)"
+  },
+  "fuzzy_001": {
+    "id": "fuzzy_001",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.050 < 0.5",
+    "value": 0.05
+  },
+  "fuzzy_002": {
+    "id": "fuzzy_002",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.050 < 0.5",
+    "value": 0.04999999999999982
+  },
+  "fuzzy_003": {
+    "id": "fuzzy_003",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.000 < 0.5",
+    "value": 0.0
+  },
+  "fuzzy_004": {
+    "id": "fuzzy_004",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.000 < 0.5",
+    "value": 0.0
+  },
+  "fuzzy_005": {
+    "id": "fuzzy_005",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.000 < 0.5",
+    "value": 0.0
+  },
+  "fuzzy_007": {
+    "id": "fuzzy_007",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.000 < 0.5",
+    "value": 0.0
+  },
+  "fuzzy_008": {
+    "id": "fuzzy_008",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.000 < 0.5",
+    "value": 0.0
+  },
+  "fuzzy_009": {
+    "id": "fuzzy_009",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Łukasiewicz t-norm",
+    "rationale": "μ = 0.000 < 0.5",
+    "value": 0.0
+  },
+  "fuzzy_010": {
+    "id": "fuzzy_010",
+    "logic": "fuzzy_lukasiewicz",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Łukasiewicz t-conorm",
+    "rationale": "μ = 1.000 ≥ 0.5",
+    "value": 1.0
+  },
+  "ltl_001": {
+    "id": "ltl_001",
+    "logic": "linear_temporal_logic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "finite-trace LTL model check (last state self-looped)",
+    "rationale": "the observed trace violates the specification",
+    "countermodel": "s0=[administer_antibiotic] ; s1=[∅] ; s2=[check_vitals] ; s3=[∅] ; s4↺=[check_vitals] loop s4→…→s4→s4",
+    "spec": "G(administer_antibiotic -> X(check_vitals))",
+    "trace_len": 5
+  },
+  "ltl_002": {
+    "id": "ltl_002",
+    "logic": "linear_temporal_logic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "finite-trace LTL model check (last state self-looped)",
+    "rationale": "the observed trace violates the specification",
+    "countermodel": "s0=[loan_application] ; s1=[credit_check] ; s2=[credit_check] ; s3=[∅] ; s4↺=[loan_decision] loop s4→…→s4→s4",
+    "spec": "G(loan_application -> (credit_check U loan_decision))",
+    "trace_len": 5
+  },
+  "ltl_009": {
+    "id": "ltl_009",
+    "logic": "linear_temporal_logic",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "finite-trace LTL model check (last state self-looped)",
+    "rationale": "the observed trace satisfies the specification",
+    "countermodel": null,
+    "spec": "G(battery_low -> F(charging))",
+    "trace_len": 7
+  },
+  "intuit_002": {
+    "id": "intuit_002",
+    "logic": "intuitionistic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Kripke countermodel search (≤4 worlds)",
+    "rationale": "a Kripke model forces the premises but not the conclusion at some world",
+    "countermodel": "worlds 0..1, order: 0≤1; valuation enforceable@{1}; fails at world 0",
+    "sequent": "¬¬enforceable ⊢ enforceable"
+  },
+  "intuit_004": {
+    "id": "intuit_004",
+    "logic": "intuitionistic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Kripke countermodel search (≤4 worlds)",
+    "rationale": "a Kripke model forces the premises but not the conclusion at some world",
+    "countermodel": "worlds 0..1, order: 0≤1; valuation outperformance_5yr@{1}; fails at world 0",
+    "sequent": "¬¬outperformance_5yr ⊢ outperformance_5yr"
+  },
+  "intuit_005": {
+    "id": "intuit_005",
+    "logic": "intuitionistic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Kripke countermodel search (≤4 worlds)",
+    "rationale": "a Kripke model forces the premises but not the conclusion at some world",
+    "countermodel": "worlds 0..1, order: 0≤1; valuation current_limit_200@{1}; fails at world 0",
+    "sequent": "¬¬current_limit_200 ⊢ current_limit_200"
+  },
+  "intuit_008": {
+    "id": "intuit_008",
+    "logic": "intuitionistic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Kripke countermodel search (≤4 worlds)",
+    "rationale": "a Kripke model forces the premises but not the conclusion at some world",
+    "countermodel": "worlds 0..1, order: 0≤1; valuation highest_in_EU@{1}; fails at world 0",
+    "sequent": "¬¬highest_in_EU ⊢ highest_in_EU"
+  },
+  "intuit_009": {
+    "id": "intuit_009",
+    "logic": "intuitionistic",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Kripke countermodel search (≤4 worlds)",
+    "rationale": "a Kripke model forces the premises but not the conclusion at some world",
+    "countermodel": "worlds 0..1, order: 0≤1; valuation currently_profitable@{1}; fails at world 0",
+    "sequent": "¬¬currently_profitable ⊢ currently_profitable"
+  },
+  "ds_001": {
+    "id": "ds_001",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Dempster–Shafer",
+    "rationale": "Bel(h)=0.850 ≥ 0.5 (K=0.200)",
+    "value": 0.8499999999999999
+  },
+  "ds_003": {
+    "id": "ds_003",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "undecided",
+    "method": "Dempster–Shafer",
+    "rationale": "conflict K=0.812 > 0.5: combination unreliable",
+    "value": 0.4933333333333334
+  },
+  "ds_004": {
+    "id": "ds_004",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Dempster–Shafer",
+    "rationale": "Bel(h)=0.978 ≥ 0.85 (K=0.281)",
+    "value": 0.9776436693658386
+  },
+  "ds_005": {
+    "id": "ds_005",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Dempster–Shafer",
+    "rationale": "Bel(h)=0.870 ≥ 0.5 (K=0.311)",
+    "value": 0.8697829716193655
+  },
+  "ds_007": {
+    "id": "ds_007",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Dempster–Shafer",
+    "rationale": "Bel(h)=0.879 ≥ 0.85 (K=0.350)",
+    "value": 0.8789444132509828
+  },
+  "ds_008": {
+    "id": "ds_008",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "does_not_entail",
+    "method": "Dempster–Shafer",
+    "rationale": "Bel(h)=0.270 < 0.5 (K=0.395)",
+    "value": 0.2700653044027807
+  },
+  "ds_009": {
+    "id": "ds_009",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "undecided",
+    "method": "Dempster–Shafer",
+    "rationale": "conflict K=0.610 > 0.5: combination unreliable",
+    "value": 0.7999047165316813
+  },
+  "ds_010": {
+    "id": "ds_010",
+    "logic": "dempster_shafer",
+    "status": "decided",
+    "gold_verdict": "entails",
+    "method": "Dempster–Shafer",
+    "rationale": "Bel(h)=0.920 ≥ 0.5 (K=0.273)",
+    "value": 0.9196035242290749
+  }
+}
